@@ -1,0 +1,57 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Modern e-commerce palette */
+  --color-primary: #0f172a; /* deep navy for headings */
+  --color-accent:  #ff6b35; /* warm orange CTA */
+  --color-accent-2:#6366F1; /* supporting indigo */
+  --color-secondary:#06B6D4; /* cyan for badges */
+  --color-bg:      #F3F6FB; /* slightly cool, modern background */
+  --color-surface: #FFFFFF;
+  --color-text:    #0b1220;
+  --color-muted:   #6B7280;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error:   #EF4444;
+}
+
+/* Custom global styles using CSS variables */
+html, body {
+  height: 100%;
+  background: linear-gradient(180deg, rgba(243,246,251,1) 0%, rgba(255,255,255,1) 100%);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container-wide {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+/* Navbar specific font */
+nav {
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Slightly larger wishlist/heart styling */
+.wishlist-heart {
+  font-size: 1.35rem; /* ~22px */
+  line-height: 1;
+  color: var(--color-accent);
+}
+
